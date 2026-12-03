@@ -1,0 +1,36 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Machine learning checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# External Teal repository
+teal/
+
+# Accidental empty files
+/install-extension
+/ms-python.python
+/ms-python.vscode-pylance

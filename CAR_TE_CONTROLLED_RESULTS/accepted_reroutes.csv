@@ -1,0 +1,2 @@
+scenario,target_link,source,destination,old_path,new_path,traffic_moved
+33,6->10,5,8,5-6-10-8,5-7-9-8,500.0

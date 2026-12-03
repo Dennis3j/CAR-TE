@@ -1,0 +1,9 @@
+problem,num_nodes,num_edges,traffic_seed,scale_factor,tm_model,total_demand,algo,num_paths,edge_disjoint,dist_metric,objective,obj_val,runtime
+B4.json,12,38,28,1.0,real,27631.546875,Teal,4,True,min-hop,total_flow,24318.80859375,0.024403810501098633
+B4.json,12,38,29,1.0,real,26872.892578125,Teal,4,True,min-hop,total_flow,24203.63671875,0.025470733642578125
+B4.json,12,38,30,1.0,real,27954.48046875,Teal,4,True,min-hop,total_flow,25459.154296875,0.017023086547851562
+B4.json,12,38,31,1.0,real,27966.404296875,Teal,4,True,min-hop,total_flow,25182.984375,0.015468120574951172
+B4.json,12,38,32,1.0,real,29260.921875,Teal,4,True,min-hop,total_flow,26991.88671875,0.006308555603027344
+B4.json,12,38,33,1.0,real,28288.6328125,Teal,4,True,min-hop,total_flow,26071.271484375,0.007943868637084961
+B4.json,12,38,34,1.0,real,28490.2421875,Teal,4,True,min-hop,total_flow,24698.974609375,0.007962942123413086
+B4.json,12,38,35,1.0,real,27384.470703125,Teal,4,True,min-hop,total_flow,24213.625,0.006650686264038086

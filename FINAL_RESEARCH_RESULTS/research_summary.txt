@@ -1,0 +1,17 @@
+CS 6730 | Google B4 scenarios 28-35
+===================================
+Controlled CAR-TE demand-weighted allocation: 99.74%
+Teal 10 epochs / 5 ADMM, 3-seed mean: 93.63%
+Teal 50 epochs / 5 ADMM, 3-seed mean: 93.84%
+Original CAR-TE congestion: 2697.83 -> 1428.26 (47.06% reduction)
+Controlled CAR-TE congestion: 1365.14 -> 1300.59 (4.73% reduction)
+Original CAR-TE rerouting: 13 accepted batches, 15 path moves (previous validated run).
+Controlled CAR-TE rerouting: 1 accepted batch, 1 path move (previous validated run).
+
+LIMITATIONS
+- CAR-TE and Teal share candidate path sets, but differ in allocation methods.
+- CAR-TE's congestion score is compared to its own greedy baseline, NOT Teal.
+- Rerouting does not increase CAR-TE's already allocated traffic.
+- Teal statistics use only 3 random seeds; convergence is not established.
+- Teal's runtime does not include training; no direct runtime claim is made.
+- Each CAR-TE scenario is independently initialized; no control-plane churn claim.

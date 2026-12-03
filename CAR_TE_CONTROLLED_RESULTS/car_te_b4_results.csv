@@ -1,0 +1,9 @@
+scenario,demand,routed,allocation_percent,baseline_max_utilization,car_te_max_utilization,baseline_congestion_score,car_te_congestion_score,congested_links_before,congested_links_after,persistent_links,feasible_candidate_moves_checked,accepted_link_batches,accepted_path_moves,valid
+28,27631.5456,27379.162,99.0866,100.0,100.0,200.0,200.0,2,2,0,0,0,0,True
+29,26872.894,26872.894,100.0,100.0,100.0,120.7054,120.7054,2,2,2,45,0,0,True
+30,27954.48,27954.48,100.0,100.0,100.0,125.3427,125.3427,3,3,2,45,0,0,True
+31,27966.4039,27966.4039,100.0,100.0,100.0,172.7942,172.7942,3,3,3,74,0,0,True
+32,29260.9213,29260.9213,100.0,100.0,100.0,255.3919,255.3919,3,3,3,88,0,0,True
+33,28288.6326,28288.6326,100.0,100.0,100.0,165.7287,101.1818,3,2,3,67,1,1,True
+34,28490.2407,28150.7071,98.8082,100.0,100.0,200.0,200.0,2,2,2,0,0,0,True
+35,27384.4708,27384.4708,100.0,100.0,100.0,125.1777,125.1777,2,2,2,45,0,0,True
